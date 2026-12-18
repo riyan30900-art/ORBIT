@@ -9,8 +9,9 @@
 <nav class="planet-nav" aria-label="Choisir une planète"><div class="nav-label">DESTINATIONS</div><div id="planet-list"></div></nav>
 <aside class="planet-card hidden" id="planet-card" aria-live="polite"><div class="card-top"><span class="eyebrow">PLANETARY FILE</span><button class="close-btn" id="close-card" aria-label="Fermer">×</button></div><div class="planet-index" id="planet-index">01 / 08</div><h2 id="planet-name">Mercure</h2><div class="planet-type" id="planet-type"></div><p class="planet-desc" id="planet-desc"></p><div class="stats"><div class="stat"><span>Diamètre</span><strong id="planet-diameter"></strong></div><div class="stat"><span>Année</span><strong id="planet-year"></strong></div><div class="stat"><span>Distance du Soleil</span><strong id="planet-distance"></strong></div><div class="stat"><span>Satellites</span><strong id="planet-moons"></strong></div></div><div class="card-footer"><span id="planet-tag"></span><span>NASA / ORBIT</span></div></aside>
 <div class="controls"><button class="control-btn" id="pause-btn">Ⅱ &nbsp; PAUSE</button><button class="control-btn" id="reset-btn">↺ &nbsp; VUE GLOBALE</button></div><div class="bottom-hint"><b>GLISSER</b> pour explorer &nbsp;·&nbsp; <b>CLIQUER</b> sur un monde pour en savoir plus</div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
 <script type="module">
-import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
+import * as THREE from 'three';
 import {OrbitControls} from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/controls/OrbitControls.js';
 const planets=[
 {name:'Mercure',type:'Planète tellurique',diameter:'4 879 km',year:'88 jours',distance:'57,9 M km',moons:'0',color:'#a9a49c',size:.38,orbit:7.5,speed:.018,desc:'Le plus petit monde du système solaire. Sans atmosphère dense pour retenir la chaleur, ses températures passent d’un extrême à l’autre.',tag:'MONDE ROCHEUX'},
