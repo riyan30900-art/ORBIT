@@ -393,7 +393,7 @@ function tick(ms){const dt=Math.min(.04,prev?(ms-prev)/1000:.016);prev=ms;if(!ro
  renderer.render(scene,camera);
 }
 function open(){root.classList.add('open');el('frontier-screen').classList.remove('hidden');if(!running)start();}
-function close(){root.classList.remove('open');document.exitPointerLock?.();if(renderer)renderer.setAnimationLoop(null);}
+function close(){root.classList.remove('open');document.exitPointerLock?.();}
 el('open-frontier').addEventListener('click',open);el('frontier-close').addEventListener('click',close);el('frontier-start').addEventListener('click',()=>{el('frontier-screen').classList.add('hidden');canvas.requestPointerLock?.();});
 canvas.addEventListener('click',()=>{if(root.classList.contains('open')&&el('frontier-screen').classList.contains('hidden'))canvas.requestPointerLock?.();});
 document.addEventListener('mousemove',e=>{if(document.pointerLockElement!==canvas||!root.classList.contains('open'))return;yaw-=e.movementX*.0022;pitch-=e.movementY*.0018;pitch=THREE.MathUtils.clamp(pitch,-1.35,1.35);});
