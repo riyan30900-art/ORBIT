@@ -40,7 +40,7 @@ import * as THREE from 'three';
  const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:false});
  renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.8));renderer.setSize(innerWidth,innerHeight);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.18;
  const scene=new THREE.Scene();scene.background=new THREE.Color(0x030711);scene.fog=new THREE.FogExp2(0x030711,.0024);
- const camera=new THREE.PerspectiveCamera( sixtyFov,innerWidth/innerHeight,.1,900);camera.position.set(0,5.2,13);
+ const camera=new THREE.PerspectiveCamera(60,innerWidth/innerHeight,.1,900);camera.position.set(0,5.2,13);
  scene.add(new THREE.HemisphereLight(0x9dbbff,0x101525,1.05));
  const keyLight=new THREE.DirectionalLight(0xc5ddff,2.1);keyLight.position.set(-5,9,7);scene.add(keyLight);
  const cyanLight=new THREE.PointLight(0x36dfff,34,32,2);cyanLight.position.set(0,1,2.4);scene.add(cyanLight);
