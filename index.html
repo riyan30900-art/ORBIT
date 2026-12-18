@@ -18,6 +18,7 @@
   </div>
   <div class="news-foot"><strong>ORBIT / NOTE ÉDITORIALE</strong> — Sélection mise à jour le 18 décembre 2026. Chaque article renvoie vers sa publication d’origine. Les actualités de cette rubrique sont actuellement sélectionnées et actualisées manuellement.</div>
 
+</section>
 <section class="game-overlay" id="game-overlay" aria-label="Mini-jeu spatial Asteroid Run" aria-hidden="true">
  <div class="game-bg"></div><canvas class="game-canvas" id="game-canvas"></canvas>
  <div class="game-top"><div class="game-logo">ORBIT <span>/ ARCADE</span></div><button class="game-close" id="game-close">QUITTER&nbsp; ×</button></div>
@@ -66,7 +67,6 @@
  document.addEventListener('visibilitychange',()=>{if(document.hidden&&running&&!paused)togglePause();});
 })();
 </script>
-</section>
 <script>
 (()=>{const panel=document.getElementById('news-overlay');const open=document.getElementById('open-news');const close=document.getElementById('close-news');function show(){panel.classList.add('open');panel.setAttribute('aria-hidden','false');panel.scrollTop=0;}function hide(){panel.classList.remove('open');panel.setAttribute('aria-hidden','true');}open.addEventListener('click',show);close.addEventListener('click',hide);document.addEventListener('keydown',e=>{if(e.key==='Escape')hide();});})();
 </script>
