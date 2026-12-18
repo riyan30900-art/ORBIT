@@ -66,7 +66,7 @@
   if(running){if(shieldTime>0){ctx.save();ctx.strokeStyle='rgba(120,205,255,.85)';ctx.lineWidth=2;ctx.shadowBlur=18;ctx.shadowColor='#78cdff';ctx.beginPath();ctx.arc(ship.x,ship.y,25,0,Math.PI*2);ctx.stroke();ctx.restore();}if(ship.inv<=0||Math.floor(now/100)%2===0)drawShip();scoreEl.textContent=String(Math.floor(score)).padStart(5,'0');raf=requestAnimationFrame(loop);}
  }
  function open(){overlay.classList.add('open');overlay.setAttribute('aria-hidden','false');resize();intro.classList.remove('hidden');over.classList.add('hidden');pauseBtn.classList.add('hidden');renderRank();}
- function close(){overlay.classList.remove('open');overlay.setAttribute('aria-hidden','true');running=false;cancelAnimationFrame(raf);keys={};}
+ function close(){overlay.classList.remove('open');overlay.setAttribute('aria-hidden','true');running=false;cancelAnimationFrame(raf);keys={};stopMusic();}
  document.getElementById('open-game').addEventListener('click',open);document.getElementById('game-close').addEventListener('click',close);startBtn.addEventListener('click',()=>{if(musicOn)startMusic();reset();});restartBtn.addEventListener('click',reset);pauseBtn.addEventListener('click',togglePause);
  addEventListener('resize',resize);
  addEventListener('keydown',e=>{if(!overlay.classList.contains('open'))return;if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown',' '].includes(e.key))e.preventDefault();keys[e.key]=true;if(e.key.toLowerCase()==='p'){e.preventDefault();togglePause();}if(e.key==='Escape')close();});
